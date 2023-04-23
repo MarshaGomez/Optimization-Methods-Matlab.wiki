@@ -75,6 +75,8 @@ This project was created with the main object of create a complete repository wi
     * 9.6.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/9.-Multiobjective-optimization-problems#96-noninear-programming-scalarization-method) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%209/Exercise_9_6.mlx)
     * 9.7.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/9.-Multiobjective-optimization-problems#97-linear-programming-goal-method) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%209/Exercise_9_7.mlx)
 * Ch. 10 – Noncooperative game theory:
-  * Solutions: [10.2.m](https://github.com/MarshaGomez/Optimization-Methods-Matlab/blob/master/Practice/Chapter%2010/Exercise_10_2.mlx) – [10.5.m](https://github.com/MarshaGomez/Optimization-Methods-Matlab/blob/master/Practice/Chapter%2010/Exercise_10_5.mlx) 
+  * Solutions: 
+    * 10.2.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/10.-Noncooperative-game-theory#102-penalty-kick) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%2010/Exercise_10_2.mlx)
+    * 10.5.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/10.-Noncooperative-game-theory#105-merit-function) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%2010/Exercise_10_5.mlx)
 
 # Exams
