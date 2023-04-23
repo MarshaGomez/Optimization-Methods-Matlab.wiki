@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki"><img src="https://github.com/MarshaGomez/Optimization-Methods-Matlab/blob/master/Practice/img/math.png" alt="Cybersecurity" width="200"></a>
+  <a href="https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki"><img src="https://github.com/MarshaGomez/Optimization-Methods-Matlab/blob/master/Practice/img/math.png" alt="Optimization" width="200"></a>
   <br>
   Optimization Methods and Game Theory
   <br>
