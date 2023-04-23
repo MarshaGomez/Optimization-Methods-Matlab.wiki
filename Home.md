@@ -30,8 +30,6 @@
   <a href="#Exams">Exams</a> 
 </p>
 
-# Optimization Methods and Game Theory
-
 This project was created with the main object of create a complete repository with all the University of Pisa Material to study for the course of Optimization Methods and Game Theory. You can take a look at the final Documentation on this [link]() and the wiki report [here]()
 
 - - - -
