@@ -6,7 +6,7 @@
   <br>
 </h1>
 
-<h4 align="center">Online Repository</h4>
+<p align="center">Online Repository</p>
 
 <p align="center">
   <a href="https://www.codetriage.com/MarshaGomez/Optimization-Methods-Matlab">
