@@ -71,4 +71,4 @@ This project was created with the main object of create a complete repository wi
         *   10.2.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/10.-Noncooperative-game-theory#102-penalty-kick) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%2010/Exercise_10_2.mlx)
         *   10.5.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/10.-Noncooperative-game-theory#105-merit-function) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%2010/Exercise_10_5.mlx)
 
-# Exams
+## Exams
