@@ -36,7 +36,7 @@ This project was created with the main object of create a complete repository wi
 ## Exercise 
 *   [Ch. 1. Preliminaries on convex sets and convex functions:](https://github.com/MarshaGomez/Optimization-Methods-Matlab/tree/master/Material/1-convexity.pdf)
     *   Solutions:
-        *   1.1.m
+        *   1.1.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/1.-Preliminaries-on-convex-sets-and-convex-functions#11-convexity) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%201/Exercise_1_1.mlx) 
         *   1.2.m
         *   1.3.m
         *   1.4.m
