@@ -56,7 +56,7 @@ This project was created with the main object of create a complete repository wi
         *   1.18.m
 *   [Ch. 2. Existence of optimal solutions and optimality conditions:](https://github.com/MarshaGomez/Optimization-Methods-Matlab/tree/master/Material/2-existence_optimality.pdf)
     *   Solutions:
-        *   2.1.m
+        *   2.1.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/2.-Existence-of-optimal-solutions-and-optimality-conditions#21-existence-of-global-optima-for-quadratic-programming-problems) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%202/Exercise_2_1.mlx) 
         *   2.2.m
         *   2.3.m
         *   2.4.m
