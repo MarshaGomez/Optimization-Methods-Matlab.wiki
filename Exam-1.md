@@ -17,6 +17,17 @@ matlab.lang.OnOffSwitchState = 1;
 
 ## 1.1 Do global optimal solutions exist? Why?
 
+On this problem, we have an objective function with Q indefinite and for the existence of the global optimal we can apply the Eaves theorem. 
+
+$$\left\lbrace \begin{array}{ll}
+\mathrm{minimize} & \frac{1}{2}x^T Q\;x+q^T x\\
+s\ldotp t & A\;x\le b
+\end{array}\right.$$
+
+The recession cone $\Omega$ is $\mathrm{rec}\left(\Omega \right)=\left\lbrace d:A\;d\le 0\right\rbrace$ . There exists a global optimum for (P) if and only if: $d^T Q\;d\ge 0\;;\forall d\;\epsilon \;\mathrm{rec}\left(\Omega \right)$ and $d^T \left(Q\;x+q\right)\ge 0\;;\forall x\;\epsilon \;\Omega \;\mathrm{and}\;\forall d\;\epsilon \;\mathrm{rec}\left(\Omega \right)$ such that $d^T Q\;d=0$
+
+The problem is bounded, so the Theorem is satisfied, and the answer is yes, the global optimal solution exist.
+
 ## 1.2 Is it a convex problem? Why?
 
 It is a quadratic optimization problem and to prove that it is a convex optimization problem we need to show that both the objective function and the constraints are satisfy convexity properties:
