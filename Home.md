@@ -78,4 +78,4 @@ This project was created with the main object of create a complete repository wi
         *   10.5.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/10.-Noncooperative-game-theory#105-merit-function) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Practice/Chapter%2010/Exercise_10_5.mlx)
 
 ## Exams
-* Exam_1.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/Exam-1) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Exams/Exam_1.m)
+* Exam_1.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/Exam-1) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Exams/Exam_1.mlx)
