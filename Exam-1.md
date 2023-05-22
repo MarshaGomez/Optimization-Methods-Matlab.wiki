@@ -1,4 +1,4 @@
-# Optimization Problem 
+# Exercises Exam 1
 Consider the following optimization problem:
 
 $$\left\lbrace \begin{array}{ll}
@@ -15,9 +15,9 @@ clc;
 matlab.lang.OnOffSwitchState = 1;
 ````
 
-## a) Do global optimal solutions exist? Why?
+## 1.1 Do global optimal solutions exist? Why?
 
-## b) Is it a convex problem? Why?
+## 1.2 Is it a convex problem? Why?
 
 It is a quadratic optimization problem and to prove that it is a convex optimization problem we need to show that both the objective function and the constraints are satisfy convexity properties:
 * Objective Function: $f\left(x\right)=-x_1^2 +2x_1 +x_2^2 -2x_2$
