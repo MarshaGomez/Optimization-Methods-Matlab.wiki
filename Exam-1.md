@@ -103,6 +103,7 @@ xlim([-4 4]);
 ylim([-4 4]);
 hold off
 ````
+<img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_1_1.png" width="300" height="300" />
 
 ````matlab
 % Plot the objective function
@@ -129,3 +130,5 @@ ylim([-4 4]);
 % Display the plot
 hold off
 ````
+
+<img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_1_2.png" width="300" height="300" />
