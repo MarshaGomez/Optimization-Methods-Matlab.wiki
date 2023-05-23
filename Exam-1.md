@@ -156,7 +156,7 @@ $$\left\lbrace \begin{array}{ll}
 \end{array}\right.$$
 
 We need to solve the optimization problem and examine the KKT conditions: 
-1. Direction wich is feasible, $\nabla f\left(x\right)+\sum_{i=1}^m \lambda_i \nabla g_i \left(x\right)+\sum_{j=1}^p \mu_j \nabla h_j \left(x\right)$
+1. Direction wich is feasible, $$\nabla f\left(x\right)+\sum_{i=1}^m \lambda_i \nabla g_i \left(x\right)+\sum_{j=1}^p \mu_j \nabla h_j \left(x\right)$$
 2. Feasible, $g\left(x\right)\le 0\;;h\left(x\right)=0$
 3. Complement slackness, $\lambda_i \left(g_i \left(x\right)\right)=0$
 4. Lagrange non-negativity $\lambda \ge 0$
