@@ -265,4 +265,89 @@ end
 Local minima found: (1 1)
 ````
 
+* Global minima
+To find the global minima, we need to consider the boundary of the feasible region and check the objective function values at those points. $g_1 \left(x\right)=0$  and  $g_2 \left(x\right)=0$
 
+$$x_1^2 -4=0\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ x_2^2 -4=0$$
+
+````matlab
+syms x1 x2
+
+% g1 = 0
+equations = x1^2-4==0;
+variables = [x1, x2];
+
+[x, y] = solve(equations,variables);
+
+M = [x  y];
+
+% g2 = 0
+equations = x2^2-4==0;
+variables = [x1, x2];
+
+[x, y] = solve(equations,variables);
+
+M = [M
+     x  y]
+````
+
+Now, we need to check the objective function values at those points M
+
+````matlab
+n = size(M,1);
+evaluation = zeros(n,1);
+for i = 1:n     
+    evaluation(i) = objective_function(M(i, 1), M(i, 2));
+end
+
+[~, i] = min(evaluation, [], 'all');
+
+if (i)
+    fprintf("Global minima found");
+    display(M(i, :));
+end
+````
+
+## 1.7 Find the objective function and constraints of the Lagrangian dual problem.
+
+We can start with the Lagrangian Relaxation: 
+$$L\left(x,\lambda ,\mu \right)=f\left(x\right)+\sum_{i=1}^m \lambda_i g_i \left(x\right)+\sum_{j=1}^p \mu_j h_j \left(x\right)$$
+This original optimization problem with the form of Lagrangian Relaxation is as follows:
+$$L\left(x_1 ,x_2 ,\lambda_1 ,\lambda_2 \right)=-x_1^2 +2x_1 +x_2^2 -2x_2 +\lambda_1 \left(x_1^2 -4\right)+\lambda_2 \left(x_2^2 -4\right)$$
+
+````matlab
+syms x1 x2 lambda1 lambda2
+
+% Define the Objective Function and the Constraints
+objectiveFunction = -x1.^2 + 2.*x1 + x2.^2 - 2.*x2;
+constraint1 = x1.^2 - 4;
+constraint2 = x2.^2 - 4;
+
+lagrangian = objectiveFunction + lambda1*(constraint1) + lambda2*(constraint2);
+
+% Differentiate with respect to x1, x2, lambda1, lambda2
+d_x1 = diff(lagrangian, x1);
+d_x2 = diff(lagrangian, x2);
+d_lambda1 = diff(lagrangian, lambda1);
+d_lambda2 = diff(lagrangian, lambda2);
+
+fprintf("Lagrangian Dual Optimizatio Problem");
+% Solve the Lagrangian Dual
+equations = [d_x1 == 0
+             d_x2 == 0
+             d_lambda1 <= 0
+             d_lambda2 <= 0
+             lambda1>=0
+             lambda2>=0]
+
+sol = solve(equations)
+
+````
+
+````out
+sol =
+    lambda1 = 0
+    lambda2 = 0
+    x1 = 1
+    x2 = 1
+````
