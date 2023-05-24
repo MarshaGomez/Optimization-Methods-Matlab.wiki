@@ -291,6 +291,14 @@ M = [M
      x  y]
 ````
 
+````out
+M =
+    [-2  0
+      2  0
+      0 -2 
+      0  2]
+````
+
 Now, we need to check the objective function values at those points M
 
 ````matlab
