@@ -38,33 +38,25 @@ The constraints in a quadratic convex minimization is presented on the form:  $g
 
 ````matlab
 % Objective Function
-Q = [-4 0
-      0 4];
+Q = [-2 0
+      0 2];
 
 % Inequality Constraints
-A1 = [4 0
-      0 0];
-
-A2 = [0 0
-      0 4];
+A = [2 0
+     0 2];
 
 eig(Q)
-eig(A1)
-eig(A2)
+eig(A)
 ````
 
 ````out
 Q = 2×1    
-    -4
-     4
+    -2
+     2
 
-A1 = 2×1    
-     0
-     4
-
-A2 = 2×1    
-     0
-     4
+A = 2×1    
+     2
+     2
 ````
 
 In convex optimization, the objective functions should be concave and the constraints should define convex sets. However, the problem is represented has a concave objective function and convex contraints, which still qualifies it as a convex problem. Therefore, the given problem is a convex optimization problem.
