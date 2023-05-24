@@ -4,7 +4,7 @@ Consider the following optimization problem:
 $$\left\lbrace \begin{array}{ll}
 \mathrm{minimize} & -x_1^2 +2x_1 +x_2^2 -2x_2 \\
 s\ldotp t & x_1^2 -4\le 0\\
-\; & x_2^2 -4\le 0
+\ & x_2^2 -4\le 0
 \end{array}\right.$$
 
 ````matlab
@@ -20,11 +20,11 @@ matlab.lang.OnOffSwitchState = 1;
 On this problem, we have an objective function with Q indefinite and for the existence of the global optimal we can apply the Eaves theorem. 
 
 $$\left\lbrace \begin{array}{ll}
-\mathrm{minimize} & \frac{1}{2}x^T Q\;x+q^T x\\
-s\ldotp t & A\;x\le b
-\end{array}\right.$$
-
-The recession cone $\Omega$ is $\mathrm{rec}\left(\Omega \right)=\left\lbrace d:A\;d\le 0\right\rbrace$ . There exists a global optimum for (P) if and only if: $d^T Q\;d\ge 0\;;\forall d\;\epsilon \;\mathrm{rec}\left(\Omega \right)$ and $d^T \left(Q\;x+q\right)\ge 0\;;\forall x\;\epsilon \;\Omega \;\mathrm{and}\;\forall d\;\epsilon \;\mathrm{rec}\left(\Omega \right)$ such that $d^T Q\;d=0$
+    \mathrm{minimize} & \frac{1}{2}x^T Q\ x+q^T x\\
+    s\ldotp t & A\ x\le b
+    \end{array}\right.$$
+    
+    The recession cone $\Omega$ is $\mathrm{rec}\left(\Omega \right)=\left\lbrace d:A\ d\le 0\right\rbrace$ . There exists a global optimum for (P) if and only if: $d^T Q\ d\ge 0\ ;\forall d\ \epsilon \ \mathrm{rec}\left(\Omega \right)$ and $d^T \left(Q\ x+q\right)\ge 0\ ;\forall x\ \epsilon \ \Omega \ \mathrm{and}\ \forall d\ \epsilon \ \mathrm{rec}\left(\Omega \right)$ such that $d^T Q\ d=0$
 
 The problem is bounded, so the Theorem is satisfied, and the answer is yes, the global optimal solution exist.
 
@@ -34,7 +34,7 @@ It is a quadratic optimization problem and to prove that it is a convex optimiza
 * Objective Function: $f\left(x\right)=-x_1^2 +2x_1 +x_2^2 -2x_2$
 The objective function is quadratic convex minimization of the form: $f\left(x\right)=\frac{1}{2}x^T \mathrm{Qx}+q^T x+b$ . To prove convexity, we need to show that the Hessian matrix Q is positive semidefinite. A matrix Q is positive semidefinite if the eigenvalues of Q are non-negative. 
 * Constraints: $g_1 \left(x\right)=x_1^2 -4\le 0$ and $g_2 \left(x\right)=x_1^2 -4\le 0$
-The constraints in a quadratic convex minimization is presented on the form:  $g_i \left(x\right)=\frac{1}{2}x^T A_i x+{a_i }^T x+c_i \le 0\;;\;\forall i=1,\ldotp \ldotp \ldotp ,m$ . To prove convexity, we need to show that the Hessian matrices  are positive semidefinite.
+The constraints in a quadratic convex minimization is presented on the form:  $g_i \left(x\right)=\frac{1}{2}x^T A_i x+{a_i }^T x+c_i \le 0\ \ \forall i=1,\ldotp \ldotp \ldotp ,m$ . To prove convexity, we need to show that the Hessian matrices  are positive semidefinite.
 
 ````matlab
 % Objective Function
