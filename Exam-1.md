@@ -142,16 +142,16 @@ hold off
 
 We need to check the Abadie Second-Order condition to ensure the existence of a Karush-Kuhn-Tucker point (which is a point that satisfies the KKT conditions). 
 
-* Theorem - Sufficient conditions for ACQ: (Linear independence of the gradient of active constraints): If $\overline{x} \;\epsilon \;\Omega$ and the vectors are independent, then ACQ holds at $\overline{x}$:
+* Theorem - Sufficient conditions for ACQ: (Linear independence of the gradient of active constraints): If $\overline{x} \ \epsilon \ \Omega$ and the vectors are independent, then ACQ holds at $\overline{x}$:
 
 $$\left\lbrace \begin{array}{ll}
-\nabla g_i \left(\overline{x} \right) & \mathrm{for}\;i\;\epsilon \;A\left(\overline{x} \right)\\
-\nabla h_j \left(\overline{x} \right) & \mathrm{for}\;j=1,\ldotp \ldotp \ldotp ,p
+\nabla g_i \left(\overline{x} \right) & \mathrm{for}\ i\ \epsilon \ A\left(\overline{x} \right)\\
+\nabla h_j \left(\overline{x} \right) & \mathrm{for}\ j=1,\ldotp \ldotp \ldotp ,p
 \end{array}\right.$$
 
 We need to solve the optimization problem and examine the KKT conditions: 
 1. Direction wich is feasible, $$\nabla f\left(x\right)+\sum_{i=1}^m \lambda_i \nabla g_i \left(x\right)+\sum_{j=1}^p \mu_j \nabla h_j \left(x\right)$$
-2. Feasible, $g\left(x\right)\le 0\;;h\left(x\right)=0$
+2. Feasible, $g\left(x\right)\le 0\ ;h\left(x\right)=0$
 3. Complement slackness, $\lambda_i \left(g_i \left(x\right)\right)=0$
 4. Lagrange non-negativity $\lambda \ge 0$
 
@@ -183,7 +183,7 @@ fprintf('Objective Function at (0,0) : %i',objective_function(0,0));
 Objective Function at (0,0) : 0
 ````
 
-$f\left(0,0\right)=-{\left(0\right)}_1^2 +2{\left(0\right)}_1 +{\left(0\right)}_2^2 -2{\left(0\right)}_2 =0$  . We need to check the second-order partial derivates of the objective function. $f_{\mathrm{xx}} =-2\;\;;\;\;f_{\mathrm{xy}} =0\;\;\;;\;\;\;f_{\mathrm{yx}} =0\;\;\;;\;\;\;f_{\mathrm{yy}} =2\;\;$ . We have a mixed second-order partial derivatives. 
+$$f\left(0,0\right)=-{\left(0\right)}_1^2 +2{\left(0\right)}_1 +{\left(0\right)}_2^2 -2{\left(0\right)}_2 =0$  . We need to check the second-order partial derivates of the objective function. $f_{\mathrm{xx}} =-2\ \ ;\ \ f_{\mathrm{xy}} =0\ \ \ ;\ \ \ f_{\mathrm{yx}} =0\ \ \ ;\ \ \ f_{\mathrm{yy}} =2\ \ $$ . We have a mixed second-order partial derivatives. 
 
 ````matlab
 H = [-2 0
@@ -229,7 +229,7 @@ variables = [x1,x2,lambda1,lambda2];
 ## 1.6 Find local minima and global minima.
 
 * Local minima
-To find the local minima, we need to find the critical points of the objective function within the feasible region. These critical points occur where the gradient of the objective function is zero or undefined and lie within the feasible region. $\frac{\partial f}{\partial x_1 }=0\;\;;\;\;\frac{\partial f}{\partial x_2 }=0$
+To find the local minima, we need to find the critical points of the objective function within the feasible region. These critical points occur where the gradient of the objective function is zero or undefined and lie within the feasible region. $\frac{\partial f}{\partial x_1 }=0\ \ ;\ \ \frac{\partial f}{\partial x_2 }=0$
 
 $$\begin{array}{l}
 \nabla f\left(x\right)=\left(-2x_1 +2\ ,\ 2x_2 -2\right)=0\\
