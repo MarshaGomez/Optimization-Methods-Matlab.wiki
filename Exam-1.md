@@ -24,7 +24,7 @@ $$\left\lbrace \begin{array}{ll}
     s\ldotp t & A\ x\le b
     \end{array}\right.$$
     
-    The recession cone $\Omega$ is $\mathrm{rec}\left(\Omega \right)=\left\lbrace d:A\ d\le 0\right\rbrace$ . There exists a global optimum for (P) if and only if: $d^T Q\ d\ge 0\ ;\forall d\ \epsilon \ \mathrm{rec}\left(\Omega \right)$ and $d^T \left(Q\ x+q\right)\ge 0\ ;\forall x\ \epsilon \ \Omega \ \mathrm{and}\ \forall d\ \epsilon \ \mathrm{rec}\left(\Omega \right)$ such that $d^T Q\ d=0$
+The recession cone $\Omega$ is $\mathrm{rec}\left(\Omega \right)=\left\lbrace d:A\ d\le 0\right\rbrace$ . There exists a global optimum for (P) if and only if: $d^T Q\ d\ge 0\ ;\forall d\ \epsilon \ \mathrm{rec}\left(\Omega \right)$ and $d^T \left(Q\ x+q\right)\ge 0\ ;\forall x\ \epsilon \ \Omega \ \mathrm{and}\ \forall d\ \epsilon \ \mathrm{rec}\left(\Omega \right)$ such that $d^T Q\ d=0$
 
 The problem is bounded, so the Theorem is satisfied, and the answer is yes, the global optimal solution exist.
 
