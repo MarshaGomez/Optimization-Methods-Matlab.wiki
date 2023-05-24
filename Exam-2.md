@@ -1,0 +1,1 @@
+[Exercise 2.](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Exams/Exam_2.mlx) 
