@@ -1,4 +1,3 @@
-# Exercises Exam 1
 [Exercise 1.](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Exams/Exam_1.mlx) Consider the following optimization problem:
 
 $$\left\lbrace \begin{array}{ll}
