@@ -38,25 +38,27 @@ The constraints in a quadratic convex minimization is presented on the form:  $g
 
 ````matlab
 % Objective Function
-Q = [-2 0
-      0 2];
+Q = [-4 0
+      0 4];
 
 % Inequality Constraints
-A = [2 0
-     0 2];
+A = [4 0
+     0 4];
 
 eig(Q)
 eig(A)
 ````
 
 ````out
+Eigen Values Objective Function:
 Q = 2×1    
-    -2
-     2
+    -4
+     4
 
+Eigen Values Contraints:
 A = 2×1    
-     2
-     2
+     4
+     4
 ````
 
 In convex optimization, the objective functions should be concave and the constraints should define convex sets. However, the problem is represented has a concave objective function and convex contraints, which still qualifies it as a convex problem. Therefore, the given problem is a convex optimization problem.
@@ -167,3 +169,100 @@ x_2^2 -4 & \le 0\\
 \end{array}\right.$$
 
 From the complementary slackness conditions, we can observe that is a constraints is inactive(not-binding), the corresponding Lagrange multiplier is zero. Therefore, is $\lambda_1 >0$ that $x_1^2 -4\le 0$ is an active constraint, and if $\lambda_2 >0$ that $x_2^2 -4\le 0$  is an active contraint. With this observations, we can conclude that the Abadie Constraint Qualification holds at any feasible point for the given optimization problem.
+
+## 1.4 Is the point (0, 0) a local minimum? Why?
+
+We need to understand the function at that point $x^{\star } =\left(0,0\right)$ and examine the behavior of the objective function in the vicinity of that point. 
+The objective function is $f\left(x\right)=-x_1^2 +2x_1 +x_2^2 -2x_2$ . Let-s evaluate at point $x^{\star } =\left(0,0\right)$
+
+````matlab
+fprintf('Objective Function at (0,0) : %i',objective_function(0,0));
+````
+
+````out
+Objective Function at (0,0) : 0
+````
+
+$f\left(0,0\right)=-{\left(0\right)}_1^2 +2{\left(0\right)}_1 +{\left(0\right)}_2^2 -2{\left(0\right)}_2 =0$  . We need to check the second-order partial derivates of the objective function. $f_{\mathrm{xx}} =-2\;\;;\;\;f_{\mathrm{xy}} =0\;\;\;;\;\;\;f_{\mathrm{yx}} =0\;\;\;;\;\;\;f_{\mathrm{yy}} =2\;\;$ . We have a mixed second-order partial derivatives. 
+
+````matlab
+H = [-2 0
+      0 2];
+fprintf('Determinant: %i', det(H));
+````
+````out
+Determinant: -4
+````
+
+The Determinant of the Hessian Matrix is negative. Therefore, the Hessian matrix is not positive definite, and we cannot conclude that the point (0,0) is a local minimum based on the second-order sufficient condition.
+
+## 1.5 Find all the solutions of the KKT system.
+
+As we see before, the KKT system is as follow:
+
+$$\left\lbrace \begin{array}{ll}
+-2x_1 +2+2\lambda_1 x_1  & =0\\
+2x_2 -2+2\lambda_2 x_2  & =0\\
+x_1^2 -4 & \le 0\\
+x_2^2 -4 & \le 0\\
+\lambda_1 \left(x_1^2 -4\right) & =0\\
+\lambda_2 \left(x_2^2 -4\right) & =0\\
+\lambda_1  & \ge 0\\
+\lambda_2  & \ge 0
+\end{array}\right.$$
+
+````matlab
+syms x1 x2 lambda1 lambda2
+equations = [-2*x1+2+2*lambda1*x1==0
+            2*x2-2+2*lambda2*x2==0
+            x1^2-4<=0
+            x2^2-4<=0
+            lambda1*(x1^2-4)==0
+            lambda2*(x2^2-4)==0
+            lambda1>=0
+            lambda2>=0]
+variables = [x1,x2,lambda1,lambda2];
+
+[x1,x2,lambda1,lambda2] = solve(equations, variables)
+````
+
+## 1.6 Find local minima and global minima.
+
+* Local minima
+To find the local minima, we need to find the critical points of the objective function within the feasible region. These critical points occur where the gradient of the objective function is zero or undefined and lie within the feasible region. $\frac{\partial f}{\partial x_1 }=0\;\;;\;\;\frac{\partial f}{\partial x_2 }=0$
+
+$$\begin{array}{l}
+\nabla f\left(x\right)=\left(-2x_1 +2\ ,\ 2x_2 -2\right)=0\\
+-2x_1 +2\ \ =\ 0\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 2x_2 -2=0\\
+x_1 =1\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ x_2 =1
+\end{array}$$
+
+
+````matlab
+A = [-2 0
+      0 2];
+b = [-2
+      2];
+
+x_local = A\b;
+````
+
+Next, we need to check if the critical point lies within the feasible region. $x^{\star } =\left(1,1\right)$ satisfies both constraints: $g_1 \left(x\right)\le 0$  and $g_2 \left(x\right)\le 0$
+
+$$\begin{array}{l}
+    x^{\star } =\left(1,1\right)\\
+    x_1^2 -4\le 0\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ {\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ x}_2^2 -4\le 0\\
+    \left(1\right)-4\le 0\ \ \mathrm{constraint}\ \mathrm{satisfied}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \left(1\right)-4\le 0\ \mathrm{constraint}\ \mathrm{satisfied}
+    \end{array}$$
+
+````matlab
+if (x_local(1)^2-4<=0) && (x_local(2)^2-4<=0)
+    fprintf("Local minima found: (%d %d)", x_local')
+end
+````
+
+````output
+Local minima found: (1 1)
+````
+
+
