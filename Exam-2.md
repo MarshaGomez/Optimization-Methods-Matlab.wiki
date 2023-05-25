@@ -64,7 +64,7 @@ f\left(x\right)=\frac{1}{2}x^T Q\;x+q^T x\\
 g\left(x\right)=Q\;x+q;
 \end{array}$$
 
-> Pseudocode: The steepest descent direction:
+> Pseudocode: The steepest descent direction
 
 ````
 % Gradient method
@@ -153,9 +153,9 @@ f\left(x\right)=\frac{1}{2}x^T Q\;x+q^T x\\
 g\left(x\right)=Q\;x+q;
 \end{array}$$
 
-Conjugate gradient method for quadratic functions with linear search:
 
-> Pseudocode
+
+> Pseudocode: Conjugate gradient method for quadratic functions with linear search
 ````
 % Conjugate method
 Choose x0 i=0
@@ -229,8 +229,9 @@ On this case, we can easily see that the convergence rate is quicklier than the 
 ## 2.5 Find the global minimum by using the Newton method 
 Starting from the point (0, 0, 0, 0). How many iterations are needed? We can conclude an objective function is strongly convex because the Hessian of the function is positive definite, and we get the global convergence because the direction is a descent direction: $\nabla f{\left(x^k \right)}^T d^k =-\nabla f{\left(x^k \right)}^T {\left\lbrack \nabla^2 f\left(x^k \right)\right\rbrack }^{-1} \nabla \left(f\left(x^k \right)\right)<0$
 
-Newton method basic version:
-> Pseudocode 
+
+> Pseudocode: Newton method basic version
+
 ````
 % Newton method
 Choose x0 i=0
