@@ -48,6 +48,7 @@ eig(Q)
 eig(A)
 ````
 
+> Output
 ````out
 Eigen Values Objective Function:
 Q = 2×1    
@@ -107,6 +108,7 @@ xlim([-4 4]);
 ylim([-4 4]);
 hold off
 ````
+> Output
 <img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_1_1.png" width="300" height="300" />
 
 ````matlab
@@ -134,7 +136,7 @@ ylim([-4 4]);
 % Display the plot
 hold off
 ````
-
+> Output
 <img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_1_2.png" width="300" height="300" />
 
 ## 1.3 Does the Abadie constraints qualification hold in any feasible point? Why?
@@ -178,6 +180,7 @@ The objective function is $f\left(x\right)=-x_1^2 +2x_1 +x_2^2 -2x_2$ . Let-s ev
 fprintf('Objective Function at (0,0) : %i',objective_function(0,0));
 ````
 
+> Output
 ````out
 Objective Function at (0,0) : 0
 ````
@@ -189,6 +192,7 @@ H = [-2 0
       0 2];
 fprintf('Determinant: %i', det(H));
 ````
+> Output
 ````out
 Determinant: -4
 ````
@@ -260,6 +264,7 @@ if (x_local(1)^2-4<=0) && (x_local(2)^2-4<=0)
 end
 ````
 
+> Output
 ````output
 Local minima found: (1 1)
 ````
@@ -289,7 +294,7 @@ variables = [x1, x2];
 M = [M
      x  y]
 ````
-
+> Output
 ````out
 M =
     [-2  0
@@ -350,7 +355,7 @@ equations = [d_x1 == 0
 sol = solve(equations)
 
 ````
-
+> Output
 ````out
 sol =
     lambda1 = 0
