@@ -241,3 +241,35 @@ while (g ~= 0)
     i = i + 1;
 end
 ````
+
+````matlab
+x0 = [0
+      0
+      0
+      0];
+
+i = 0;
+x = x0;
+
+v = (1/2)*x'*Q*x + q'*x;
+g = Q*x + q;
+
+fprintf("\n \n Newton method basic version \n");
+fprintf("i \t f(x) \t \t \t ||grad f(x)|| \n");
+while (norm(g) > tolerance)
+    fprintf("%i \t %2.10f \t \t %2.10f \n", i, v, norm(g));
+    d = -Q\g;
+    x = x + d;
+    i = i + 1;
+
+    v = (1/2)*x'*Q*x + q'*x;
+    g = Q*x + q;
+end  
+````
+
+> Output
+````out
+ Newton method basic version 
+i 	 f(x) 	 	 	 ||grad f(x)|| 
+0 	 0.0000000000 	 	 7.0710678119 
+````
