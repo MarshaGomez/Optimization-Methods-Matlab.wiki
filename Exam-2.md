@@ -23,7 +23,7 @@ a_6  & a_8  & 2a_3  & a_{10} \\
 a_7  & a_9  & a_{10}  & 2a_4 
 \end{array}\right\rbrack$$
 
-> Matlab code
+
 
 ````matlab
 H = [4 0 1 0
@@ -69,7 +69,6 @@ while (norm(g) > tolerance)
 end
 ````
 
-> Matlab code
 
 ````matlab
 q = [-5
