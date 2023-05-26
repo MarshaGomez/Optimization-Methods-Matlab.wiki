@@ -15,6 +15,25 @@ matlab.lang.OnOffSwitchState = 1;
 
 ## 2.1 Do global optimal solutions exist? Why?
 
+To determine convexity, we need to examine the Hessian Matrix, the second partial derivates of the objective function with respect to the variables. On the next 1.2 we can check that our Hessian Matrix is strongly convex and we know that in any convex optimization problem the feasible region is a convex set. 
+Using the Theorem weierstrass that says if the objective funciton is continuous and the feasible region is closed and bounded, then at least a global optimum exists. 
+On this problem using Collory 3 were the objective function is continuous and coercive and the feasible region is closed, then at least a global minimum exists. Coercivity is the  $\lim_{\left\|x\right\|\to \infty } f\left(x\right)=+\infty$
+
+````matlab
+% In this case we use 1 variable, because is an approximation calculation
+objective_function = @(x) 2*x^2 + x*x + x^2 + 2*x*x + 3*x^2 + x*x + 2*x^2 - 5*x - 4*x + 3*x;
+syms x
+
+limit = limit(objective_function(x), x, Inf)
+````
+
+> Output
+
+limit = $\infty$
+
+
+Since the objective function is coercive, there exists a global optimum.
+
 ## 2.2 Is it a convex problem? Why?
 
 We need to analyze the convexity of each term and the objective function as a whole. A function is convex if the Hessian Matrix is positive semi-definite. 
