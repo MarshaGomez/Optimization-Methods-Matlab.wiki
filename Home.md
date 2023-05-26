@@ -79,3 +79,4 @@ This project was created with the main object of create a complete repository wi
 
 ## Exams
 * Exam_1.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/Exam-1) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Exams/Exam_1.mlx)
+* Exam_2.m [(Check on Github)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/wiki/Exam-2) [(Download)](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Exams/Exam_2.mlx)
