@@ -6,6 +6,7 @@ x\ \epsilon \ \Re^4  & \
 \end{array}\right.$$
 
 ````matlab
+clear global;
 close all;
 clear;
 clc;
