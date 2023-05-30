@@ -186,7 +186,7 @@ From the complementary slackness conditions, we can observe that is a constraint
 ## 1.4 Is the point (0, 0) a local minimum? Why?
 
 We need to understand the function at that point $x^{\star } =\left(0,0\right)$ and examine the behavior of the objective function in the vicinity of that point. 
-The objective function is $f\left(x\right)=-x_1^2 +2x_1 +x_2^2 -2x_2$ . Let-s evaluate at point $x^{\star } =\left(0,0\right)$
+The objective function is $f\left(x\right)=-x_1^2 +2x_1 +x_2^2 -2x_2$ . Let's evaluate at point $x^{\star } =\left(0,0\right)$
 
 ````matlab
 fprintf('Objective Function at (0,0) : %i',objective_function(0,0));
