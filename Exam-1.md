@@ -197,7 +197,9 @@ fprintf('Objective Function at (0,0) : %i',objective_function(0,0));
 Objective Function at (0,0) : 0
 ````
 
-$$f\left(0,0\right)=-{\left(0\right)}_1^2 +2{\left(0\right)}_1 +{\left(0\right)}_2^2 -2{\left(0\right)}_2 =0$  . We need to check the second-order partial derivates of the objective function. $f_{\mathrm{xx}} =-2\ \ ;\ \ f_{\mathrm{xy}} =0\ \ \ ;\ \ \ f_{\mathrm{yx}} =0\ \ \ ;\ \ \ f_{\mathrm{yy}} =2\ \ $$ . We have a mixed second-order partial derivatives. 
+$$f\left(0,0\right)=-{\left(0\right)}_1^2 +2{\left(0\right)}_1 +{\left(0\right)}_2^2 -2{\left(0\right)}_2 =0$$
+
+We need to check the second-order partial derivate of the objective function. $f_{\mathrm{xx}} =-2\ \ ;\ \ f_{\mathrm{xy}} =0\ \ \  \ \ \ f_{\mathrm{yx}} =0\ \ \  \ \ \ f_{\mathrm{yy}} =2\ \ $ .We have a mixed second-order partial derivatives. 
 
 ````matlab
 H = [-2 0
