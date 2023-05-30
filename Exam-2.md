@@ -60,6 +60,7 @@ Q = [4 0 1 0
 
 fprintf('Eigen Values Objective Function:');
 display(eig(Q))
+fprintf('Determinant: %i', det(Q));
 ````
 
 > Output
@@ -70,6 +71,7 @@ Eigen Values Objective Function:
     3.5933
     4.0000
     7.3460
+
 ````
 Since all the eigenvalues are positive and not zero, we can conclude that Hessian Matrix is positive definite, therefore is a strongly convex optimization problem.
 
