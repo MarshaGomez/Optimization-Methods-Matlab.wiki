@@ -41,11 +41,18 @@ Q = [-4 0
       0 4];
 
 % Inequality Constraints
-A = [4 0
-     0 4];
+A1 = [4 0
+      0 0];
 
-eig(Q)
-eig(A)
+A2 = [0 0
+      0 4];
+
+fprintf('Eigen Values Objective Function:');
+display(eig(Q));
+fprintf('Eigen Values Contraints 1:');
+display(eig(A1));
+fprintf('Eigen Values Contraints 2:');
+display(eig(A2));
 ````
 
 > Output
@@ -55,9 +62,14 @@ Q = 2×1
     -4
      4
 
-Eigen Values Contraints:
-A = 2×1    
+Eigen Values Contraints 1:
+A1 = 2×1    
+     0
      4
+
+Eigen Values Contraints 2:
+A2 = 2×1    
+     0
      4
 ````
 
