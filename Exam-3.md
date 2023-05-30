@@ -13,5 +13,8 @@ s\ldotp t & x_1 \ge 0\\
 ## 3.4 Find all the minima by using the scalarization method.
 ## 3.5 Find all the weak minima by using the scalarization method.
 ## 3.6 Find the ideal point.
-## 3.7 Apply the goal method with ${\left\|\ldotp \right\|}_1$
-## 3.8 Apply the goal method with ${\left\|\ldotp \right\|}_2$
+## 3.7 Apply the goal method with L1
+## 3.8 Apply the goal method with L2
+## 3.9 Apply the goal method with L-infinity
+
+
