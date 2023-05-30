@@ -7,6 +7,7 @@ s\ldotp t & x_1^2 -4\le 0\\
 \end{array}\right.$$
 
 ````matlab
+clear global;
 close all;
 clear;
 clc;
