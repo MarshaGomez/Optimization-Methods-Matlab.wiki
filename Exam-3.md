@@ -64,6 +64,29 @@ hold off
 > Output
 <img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_3_1.png" width="300" height="300" /> 
 
+````matlab
+% Create 2D Plot
+figure;
+contour(X1,X2,F1, [0 0], 'k', 'LineWidth', 0.5);
+
+hold on
+contour(X1,X2,F2, [0 0], 'k', 'LineWidth', 0.5);
+contour(X1,X2,C1, [0 0], 'b', 'LineWidth', 0.3);
+contour(X1,X2,C2, [0 0], 'g', 'LineWidth', 0.3);
+contour(X1,X2,C3, [0 0], 'r', 'LineWidth', 0.3);
+
+legend('F1', 'F2', 'C1', 'C2', 'C3');
+xlim([-5 10]);
+ylim([-5 10]);
+title('2D Multi-objective Optimization Problem');
+
+grid on
+hold off
+````
+
+> Output
+<img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_3_2.png" width="300" height="300" />
+
 
 ## 3.2 Do minima exist? Why?
 ## 3.3 Is the point (0, 2) a weak minimum? Why?
