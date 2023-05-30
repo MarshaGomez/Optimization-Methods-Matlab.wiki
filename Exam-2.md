@@ -72,13 +72,14 @@ Eigen Values Objective Function:
     4.0000
     7.3460
 
+Determinant: 112
 ````
-Since all the eigenvalues are positive and not zero, we can conclude that Hessian Matrix is positive definite, therefore is a strongly convex optimization problem.
+Since all the eigenvalues are positive and not zero, also the Determinant of the Hessian matrix positive definite, we can conclude that Hessian Matrix is positive definite, therefore is a strongly convex optimization problem.
 
 ## 2.3 Find the global minimum by using the gradient method with exact line search.
 Starting from the point $\left(0,0,0,0\right)\ \ \mathrm{with}\ \left\|\nabla f\left(x\right)\right\|<{10}^{-6}$ as stopping criterion. How many iterations are needed?
 
-The function is a quadratic function with the form:
+The optimization problem is unconstraint and the objective function is a quadratic, where Q is positive definite, as follows:
 
 $$\begin{array}{l}
 f\left(x\right)=\frac{1}{2}x^T Q\;x+q^T x\\
@@ -167,7 +168,7 @@ $$d^k =\left\lbrace \begin{array}{ll}
 -g^k +\beta_k d^{k-1}  & \mathrm{if}\;k\ge 1
 \end{array}\right.$$
 
-The optimization problem is unconstraint and the objective function is a quadratic, where Q is positive definite, as follows:
+The optimization problem is unconstrained and the objective function is a quadratic, where Q is positive definite, as follows:
 
 $$\begin{array}{l}
 f\left(x\right)=\frac{1}{2}x^T Q\;x+q^T x\\
