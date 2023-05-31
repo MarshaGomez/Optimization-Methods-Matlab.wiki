@@ -145,6 +145,81 @@ F2: -4.50
 
 It means, exists at least one better objective function values for at least one objective compare to the point (0,2). Therefore, this point is not a weak minima.
 
+
+We can also check by solving the corresponding auxiliary problems:
+
+$$\left\lbrace \begin{array}{ll}
+\mathrm{maximize} & v\\
+s\ldotp t & v\le \varepsilon_1 \\
+ & f_i \left(x\right)+\varepsilon_i \le f_i \left(x^{\star } \right)\\
+ & \varepsilon_i \ge 0\\
+ & x\ \epsilon \ \Omega 
+\end{array}\right.$$
+
+Then $f\left(x^{\star } \right)=\left(2,4\right)$
+
+The formula is transform to:
+
+$$\left\lbrace \begin{array}{ll}
+-\mathrm{minimize} & -v\\
+s\ldotp t & v\le \varepsilon_1 \\
+ & f_i \left(x\right)+\varepsilon_i \le f_i \left(x^{\star } \right)\\
+ & \varepsilon_i \ge 0\\
+ & x\ \epsilon \ \Omega 
+\end{array}\right.$$
+
+````matlab
+x = [0
+     2];
+
+C = [ 0  1
+     -1 -2];
+
+A = [-1  0
+      0 -1
+      1  1];
+
+b = [0
+     0
+     5];
+
+% Number of variables
+n = size(C,2);
+% Number of objective functions
+p = size(C,1);
+% Number of Constraints
+m = size(A,1);
+
+c = [zeros(n,1)
+     zeros(p,1)
+     -1 ];
+
+P = [zeros(p,n) -eye(p) ones(p,1)
+     C eye(p) zeros(p,1)
+     A zeros(m,p) zeros(m,1)
+     zeros(n,n) -eye(p) zeros(p,1) ];
+
+q = [zeros(p,1)
+     C*x
+     b
+     zeros(p,1)];
+
+options = optimset('Display', 'off');
+[optimal,v_weak_minimum] = linprog(c,P,q,[],[],[],[],[],options);
+
+fprintf("Weak Minima at point (%2.2f %2.2f): %2.2f",x(1),x(2),v_weak_minimum);
+
+fprintf("Optimal Solution (%2.2f %2.2f) \n", optimal(1), optimal(2));
+fprintf("Slackness Variables (epsilon1 = %2.2f epsilon2 = %2.2f epsilon2 = %2.2f) \n", optimal(3), optimal(4), optimal(5));
+````
+
+````out
+Weak Minima at point (0.00 2.00): -1.50
+
+Optimal Solution (4.50 0.50) 
+Slackness Variables (epsilon1 = 1.50 epsilon2 = 1.50 epsilon2 = 1.50) 
+````
+
 ## 3.4 Find all the minima by using the scalarization method.
 ## 3.5 Find all the weak minima by using the scalarization method.
 ## 3.6 Find the ideal point.
