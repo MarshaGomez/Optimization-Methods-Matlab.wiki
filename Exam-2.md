@@ -297,6 +297,22 @@ i 	 f(x) 	 	 	 ||grad f(x)||
 0 	 0.0000000000 	 	 7.0710678119 
 ````
 
+> Pseudocode: Newton  Armijo inexact line search
+
+````
+% Newton method Armijo inexact line search
+Choose x0 i=0
+Set alpha gamma tbar
+while (g~=0)
+   [search direction] d = -H\g;
+   t = tbar;
+   while f(x + t*d) > f(x) + alpha*t*d'*g
+      t = gamma*t;
+   end
+   x = x + t*d
+   i = i + 1;
+end
+````
 
 ````matlab
 clear x v g H
