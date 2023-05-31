@@ -89,6 +89,10 @@ hold off
 
 
 ## 3.2 Do minima exist? Why?
+
+As we see on the previous point, we have a convex optimization problem and the feasible region is in the non-negative quadrant of the Cartesian plane that is bounded by a triangular region. The Pareto frontier lies within this feasible region. 
+This given multi-objective optimization problem does have  minima, which correspond to the points on the Pareto frontier within the feasible region defined by the constraints.
+
 ## 3.3 Is the point (0, 2) a weak minimum? Why?
 ## 3.4 Find all the minima by using the scalarization method.
 ## 3.5 Find all the weak minima by using the scalarization method.
