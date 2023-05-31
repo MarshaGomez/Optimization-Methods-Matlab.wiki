@@ -292,9 +292,30 @@ hold off
 <img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_3_3.png" width="300" height="300" /> 
 
 ## 3.5 Find all the weak minima by using the scalarization method.
+
+
 ## 3.6 Find the ideal point.
-## 3.7 Apply the goal method with L1
-## 3.8 Apply the goal method with L2
-## 3.9 Apply the goal method with L-infinity
+
+The ideal point calculation is: $z_i =\underset{x\ \epsilon \ \Omega }{\mathrm{minimize}} \ f_i \left(x\right)$
+
+````matlab
+z = zeros(p,1);
+for i = 1:p
+    f = C(i,:)';
+    [~, z(i)] = linprog(f,A,b, [],[],[],[],[],options);
+end
+
+fprintf("The ideal point is: ");
+disp(z);
+````
+
+> Output
+````out
+The ideal point is:      (0, -10)
+````
+
+## 3.7 Apply the goal method with s=1
+## 3.8 Apply the goal method with s=2
+## 3.9 Apply the goal method with s=infinity
 
 
