@@ -94,6 +94,57 @@ As we see on the previous point, we have a convex optimization problem and the f
 This given multi-objective optimization problem does have  minima, which correspond to the points on the Pareto frontier within the feasible region defined by the constraints.
 
 ## 3.3 Is the point (0, 2) a weak minimum? Why?
+
+First of all, we have as Objective Function $f_1 \left(x\right)=x_2$ and $f_2 \left(x\right)={-x}_1 -2x_2$ . Let's evaluate both objective functions at point (0,2):
+
+````matlab
+x1 = 0;
+x2 = 2;
+
+fprintf("Evaluation at point (%2.2f %2.2f)", x1,x2);
+fprintf("F1: %2.2f",objective_function_1(x1,x2));
+fprintf("F2: %2.2f",objective_function_2(x1,x2));
+````
+
+````out
+Evaluation at point (0.00 2.00)
+F1: 2.00
+F2: -4.00
+````
+
+Now, let's consider nearby point that are within the feasible region and evaluate the objectives again with those points:
+
+````matlab
+epsilon = 0.5;
+phi = 0.5;
+
+new_x1 = x1 + epsilon;
+new_x2 = x2 - phi;
+
+fprintf("Evaluation at point (%2.2f %2.2f)", new_x1,new_x2);
+fprintf("F1: %2.2f",objective_function_1(new_x1,new_x2));
+fprintf("F2: %2.2f",objective_function_2(new_x1,new_x2));
+
+new_x1 = x1 - epsilon;
+new_x2 = x2 + phi;
+
+fprintf("Evaluation at point (%2.2f %2.2f)", new_x1,new_x2);
+fprintf("F1: %2.2f",objective_function_1(new_x1,new_x2));
+fprintf("F2: %2.2f",objective_function_2(new_x1,new_x2));
+````
+
+````out
+Evaluation at point (-0.50 2.50)
+F1: 1.50
+F2: -3.50
+
+Evaluation at point (-0.50 2.50)
+F1: 2.50
+F2: -4.50
+````
+
+It means, exists at least one better objective function values for at least one objective compare to the point (0,2). Therefore, this point is not a weak minima.
+
 ## 3.4 Find all the minima by using the scalarization method.
 ## 3.5 Find all the weak minima by using the scalarization method.
 ## 3.6 Find the ideal point.
