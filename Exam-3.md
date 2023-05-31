@@ -221,6 +221,76 @@ Slackness Variables (epsilon1 = 1.50 epsilon2 = 1.50 epsilon2 = 1.50)
 ````
 
 ## 3.4 Find all the minima by using the scalarization method.
+
+$$\left\lbrace \begin{array}{ll}
+\mathrm{minimize} & \sum_{i=1}^p \alpha_i {\ f}_i \left(x\right)\\
+s\ldotp t & x\ \epsilon \ \Omega 
+\end{array}\right.$$
+
+With scalarization method, we have the optimization problem $P_{\alpha }$ with $\alpha_1 +\alpha_2 =1$ is given by:
+
+$$\left\lbrace \begin{array}{l}
+\begin{array}{ll}
+\mathrm{minimize} & \alpha_1 \left(x_2 \right)\ +\ \alpha_2 \left(-x_1 -2x_2 \right)\\
+s\ldotp t & {-x}_1 \le 0\\
+ & {-x}_2 \le 0\\
+ & x_1 +x_2 \le 5
+\end{array}
+\end{array}\right.$$
+
+````matlab
+% x1*(alpha-1) + x2*(3*alpha-2) 
+
+figure;
+contour(X1,X2,F1, [0 0], 'k', 'LineWidth', 0.5);
+hold on
+
+contour(X1,X2,F2, [0 0], 'k', 'LineWidth', 0.5);
+contour(X1,X2,C1, [0 0], 'b', 'LineWidth', 0.3);
+contour(X1,X2,C2, [0 0], 'g', 'LineWidth', 0.3);
+contour(X1,X2,C3, [0 0], 'r', 'LineWidth', 0.3);
+
+xlim([-5 10]);
+ylim([-5 10]);
+title('2D Multi-objective Optimization Problem');
+grid on
+
+
+A = [-1  0
+      0 -1
+      1  1];
+b = [0
+     0
+     5];
+
+options = optimset("Display", "off");
+
+for alpha = 0.001 : 0.001 : 0.999
+    f = [alpha-1
+         3*alpha-2];
+    x = linprog(f,A,b,[],[],[],[],options);
+    plot3(x(1),x(2),[0 0], 'DisplayName','Alpha');
+end
+
+% Alpha = 0
+alpha = 0;
+f = [alpha-1
+     3*alpha-2];
+x = linprog(f,A,b,[],[],[],[],options);
+plot3(x(1),x(2),[0 0], 'DisplayName','Alpha 0');
+
+% Alpha = 1
+alpha = 1;
+f = [alpha-1
+     3*alpha-2];
+x = linprog(f,A,b,[],[],[],[],options);
+plot3(x(1),x(2), [0 0], 'DisplayName','Alpha 1');
+
+hold off
+````
+> Output
+<img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_3_3.png" width="300" height="300" /> 
+
 ## 3.5 Find all the weak minima by using the scalarization method.
 ## 3.6 Find the ideal point.
 ## 3.7 Apply the goal method with L1
