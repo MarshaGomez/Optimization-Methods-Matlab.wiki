@@ -231,7 +231,7 @@ With scalarization method, we have the optimization problem $P_{\alpha }$ with $
 
 $$\left\lbrace \begin{array}{l}
 \begin{array}{ll}
-\mathrm{minimize} & \alpha_1 \left(x_2 \right)\ +\ \alpha_2 \left(-x_1 -2x_2 \right)\\
+\mathrm{minimize} & \alpha_1 \left(x_2 \right)\ +\ \alpha_2 \left(-x_1 -2x_2 \right)=x_1 \left(\alpha_1 -1\right)\ +x_2 \left(3\alpha_1 -2\right)\\
 s\ldotp t & {-x}_1 \le 0\\
  & {-x}_2 \le 0\\
  & x_1 +x_2 \le 5
