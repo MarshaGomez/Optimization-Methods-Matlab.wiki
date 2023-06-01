@@ -101,6 +101,10 @@ hold off
 <img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_11_2.png" width="300" height="300" />
 
 ## 11.2 Do minima exist? Why?
+
+With the Generalized Weierstrass Theorem that says: if $f_i \left(x\right)$ is continuous for any i = 1, ... , p and the feasible region is closed and bounded, then a least a minimum exists.
+On this problem, we already analyze that is a convex problem, with the objective functions continuous and a feasible region closed and bounded, and we can conclude that a Minima exist. 
+
 ## 11.3 Is the point (5, 5) a minimum? Why?
 ## 11.4 Is the point (10, 0) a weak minimum? Why?
 ## 11.5 Find a subset of minima by using the scalarization method.
