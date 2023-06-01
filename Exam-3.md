@@ -315,7 +315,122 @@ The ideal point is:      (0, -10)
 ````
 
 ## 3.7 Apply the goal method with s=1
+
+The goal method ${\left\|\ldotp \right\|}_1$
+
+$$\left\lbrace \begin{array}{ll}
+\underset{x,y}{\mathrm{minimize}}  & \sum_{i=0}^p y_i \\
+s\ldotp t & y_i \ge C_i x-z_i \ \ \  \ \ \forall i=1,\ldotp \ldotp \ldotp ,p\\
+ & y_i \ge z_i -C_i x\ \ \  \ \ \forall i=1,\ldotp \ldotp \ldotp ,p\\
+ & A\ x\le b
+\end{array}\right.$$
+
+````matlab
+f1 = [zeros(n,1)
+     ones(p,1)];
+A1 = [ C -eye(p)
+      -C  eye(p)
+      A   zeros(m,p)];
+
+b1 = [ z
+      -z
+       b];
+
+goal_method1 = linprog(f1,A1,b1, [], [],[],[],options);
+
+fprintf("Goal Method with s=1 are: ");
+disp(goal_method1(1:n));
+````
+> Output
+````out
+Goal Method with s=1 are: 
+     5
+     0
+````
+
 ## 3.8 Apply the goal method with s=2
+
+The goal method  ${\left\|\ldotp \right\|}_2$
+
+$$\left\lbrace \begin{array}{ll}
+    \mathrm{minimize} & \frac{1}{2}{\left\|C\ x-z\right\|}_2^2 =\frac{1}{2}x^T C^T C\ x-x^T C^T z+\frac{1}{2}z^T z\ \\
+    s\ldotp t & A\ x\le b
+    \end{array}\right.$$
+
+````matlab
+H2 = C'*C;
+f2 = -C'*z;
+goal_method2 = quadprog(H2,f2,A,b, [],[],[],[],[],options);
+
+fprintf("Goal Method with s=2 are:");
+disp(goal_method2(1:n));
+````
+
+> Output
+
+````out
+Goal Method with s=2 are:
+    2.5000
+    2.5000
+````
+
 ## 3.9 Apply the goal method with s=infinity
+
+$$\left\lbrace \begin{array}{ll}
+    \underset{x,y}{\mathrm{minimize}}  & y\\
+    s\ldotp t & y\ge C_i x-z_i \ \ \  \ \ \forall i=1,\ldotp \ldotp \ldotp ,p\\
+     & y\ge z_i -C_i x\ \ \  \ \ \forall i=1,\ldotp \ldotp \ldotp ,p\\
+     & A\ x\le b
+    \end{array}\right.$$
+
+````matlab
+f_inf = [zeros(n,1)
+         1];
+A_inf = [ C -ones(p,1)
+         -C -ones(p,1)
+          A  zeros(m,1)];
+b_inf = [ z
+         -z
+          b];
+
+goal_method_inf = linprog(f_inf, A_inf,b_inf, [],[],[],[],options);
+
+fprintf("Goal Method with s=infinity");
+disp(goal_method_inf(1:n));
+````
+
+> Output
+
+````out
+Goal Method with s=infinity
+    2.5000
+    2.5000
+````
+
+Goal Method Plot with all the points
+
+````matlab
+x = [5 0 0 5];
+y = [0 0 5 0]
+goal_x = [goal_method1(1)
+          goal_method2(1)
+          goal_method_inf(1)];
+goal_y = [goal_method1(2)
+          goal_method2(2)
+          goal_method_inf(2)];
+plot(x,y,'-k');
+hold on
+plot(goal_x,goal_y,'ro');
+xlim([-5 10]);
+ylim([-5 10]);
+title('2D Multi-objective Optimization Problem');
+
+grid on
+hold off
+````
+
+> Output
+<img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_3_4.png" width="300" height="300" /> 
+
 
 
