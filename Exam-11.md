@@ -14,6 +14,22 @@ $$H_1 =\left\lbrack \begin{array}{cc}
 
 Since all the objective functions and the feasible region are convex, we can confirm that this multi-objective optimization problem is convex.
 
+````matlab
+% Evaluation of f1
+H1 = [4 0
+      0 4];
+
+fprintf("Eigen-values Objective Function f1: ");
+disp(eig(H1));
+````
+
+> Output
+````out
+Eigen-values Objective Function f1: 
+     4
+     4
+````
+
 ## 11.2 Do minima exist? Why?
 ## 11.3 Is the point (5, 5) a minimum? Why?
 ## 11.4 Is the point (10, 0) a weak minimum? Why?
