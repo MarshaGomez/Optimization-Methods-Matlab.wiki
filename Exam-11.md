@@ -30,6 +30,76 @@ Eigen-values Objective Function f1:
      4
 ````
 
+````matlab
+% Definition of the objective functions and the constraints
+objective_function_1 = @(x1,x2) x1.^2 + x2.^2 - 16.*x1 - 12.*x2;
+objective_function_2 = @(x1,x2) -x1 + 2.*x2;
+constraint_1 = @(x1,x2) x1 + x2 - 10;
+constraint_2 = @(x1,x2) -x1;
+constraint_3 = @(x1,x2) -x2;
+
+% Creation of the grid with x1 and x2
+x1 = linspace(0,10, 100);
+x2 = linspace(0,10, 100);
+[X1,X2] = meshgrid(x1,x2);
+
+% Evaluate the objective function and the feasible region
+F1 = objective_function_1(X1,X2);
+F2 = objective_function_1(X1,X2);
+C1 = constraint_1(X1,X2);
+C2 = constraint_2(X1,X2);
+C3 = constraint_3(X1,X2);
+````
+
+````matlab
+% Create 3D plot
+figure;
+surf(X1,X2,F1);
+hold on
+surf(X1,X2,F2);
+surf(X1,X2,C1, 'FaceAlpha', 0.3);
+surf(X1,X2,C2, 'FaceAlpha', 0.3);
+surf(X1,X2,C3, 'FaceAlpha', 0.3);
+
+xlabel("x1");
+ylabel("x2");
+zlabel("Objective Function");
+
+legend("F1", "F2", "C1", "C2", "C3");
+title("3D Multi-objective Function");
+
+view(3);
+hold off
+````
+
+> Output
+<img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_11_1.png" width="300" height="300" />
+
+````matlab
+% Create 2D plot
+figure;
+contour(X1,X2,F1, [0 0]);
+hold on
+contour(X1,X2,F2, [0 0]);
+contour(X1,X2,C1, [0 0], 'g-');
+contour(X1,X2,C2, [0 0], 'r-');
+contour(X1,X2,C3, [0 0], 'b-');
+
+xlabel("x1");
+ylabel("x2");
+
+legend('F1', 'F2', 'C1', 'C2', 'C3');
+xlim([-5 15]);
+ylim([-5 15]);
+
+title('2D Multi-objective Optimization Problem');
+grid on
+
+hold off
+````
+> Output
+<img src="https://github.com/MarshaGomez/Optimization-Matlab-Exams/blob/master/Exams/img/Exam_11_2.png" width="300" height="300" />
+
 ## 11.2 Do minima exist? Why?
 ## 11.3 Is the point (5, 5) a minimum? Why?
 ## 11.4 Is the point (10, 0) a weak minimum? Why?
