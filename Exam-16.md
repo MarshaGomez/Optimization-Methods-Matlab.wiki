@@ -81,6 +81,45 @@ variables = [x1, x2, x3, y1, y2, y3, mu1, mu2]
 
 > Output
 
+$$\begin{array}{l}
+\left(\begin{array}{c}
+0\le \sigma_1 \\
+0\le x_1 \\
+x_1 \,\sigma_1 =0\\
+0\le \sigma_4 \\
+0\le x_2 \\
+x_2 \,\sigma_4 =0\\
+0\le \sigma_2 \\
+0\le x_3 \\
+x_3 \,\sigma_2 =0\\
+0\le \sigma_5 \\
+0\le y_1 \\
+y_1 \,\sigma_5 =0\\
+0\le \sigma_3 \\
+0\le y_2 \\
+y_2 \,\sigma_3 =0\\
+0\le \sigma_6 \\
+0\le y_3 \\
+y_3 \,\sigma_6 =0\\
+x_1 +x_2 +x_3 =1\\
+y_1 +y_2 +y_3 =1
+\end{array}\right)\\
+\mathrm{}\\
+\textrm{where}\\
+\mathrm{}\\
+\;\;\sigma_1 =\mu_1 +9\,y_1 +7\,y_2 +3\,y_3 \\
+\mathrm{}\\
+\;\;\sigma_2 =\mu_1 +5\,y_1 +3\,y_2 +2\,y_3 \\
+\mathrm{}\\
+\;\;\sigma_3 =\mu_2 +3\,x_1 +6\,x_2 +4\,x_3 \\
+\mathrm{}\\
+\;\;\sigma_4 =\mu_1 +8\,y_1 +4\,y_2 +y_3 \\
+\mathrm{}\\
+\;\;\sigma_5 =\mu_2 +8\,x_1 +9\,x_2 +x_3 \\
+\mathrm{}\\
+\;\;\sigma_6 =\mu_2 +x_1 +5\,x_2 +2\,x_3 
+\end{array}$$
+
 $$\left(\begin{array}{cccccccc}
 x_1 \left(1\right) & x_2 \left(1\right) & x_3 \left(1\right) & y_1 \left(1\right) & y_2 \left(1\right) & y_3 \left(1\right) & \mu_1 \left(1\right) & \mu_2 \left(1\right)
 \end{array}\right)=\left(\begin{array}{cccccccc}
