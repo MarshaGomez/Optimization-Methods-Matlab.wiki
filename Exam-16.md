@@ -22,6 +22,9 @@ matlab.lang.OnOffSwitchState = 1;
 
 ## 16.1 Find strictly dominated strategies (if any) and reduce the cost matrices accordingly.
 
+This game is two-person non-cooperative game where the sets of pure strategies are finite, hence the sets of mixed stratergies are $X=\left\lbrace x\;\epsilon \;\Re^m :x\ge 0,\sum_{i=1}^m x_i =1\right\rbrace \;$   and  $Y=\left\lbrace y\;\epsilon \;\Re^n :y\ge 0,\sum_{j=1}^n y_j =1\right\rbrace$ . $f_{2\;} \not= -f_1$ (non-zero sum game), the cost functions are $f_1 \left(x,y\right)=x^T C_1 y$ and $f_2 \left(x,y\right)=x^T C_2 y$ , where $C_1$ and $C_2$ are $m\times n$  matrices.
+
+
 
 
 ## 16.2 Do pure strategies Nash equilibria exist? Why?
