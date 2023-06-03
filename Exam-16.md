@@ -33,3 +33,67 @@ This game is two-person non-cooperative game where the sets of pure strategies a
 
 ## 16.4 Plot the polyhedra P and Q related to the game and find all the mixed strategies Nash equilibria.
 ## 16.5 Find the KKT multipliers related to the mixed strategies Nash equilibrium.
+
+In game theory, The Karush-Kuhn-Tucker conditions are a set of necessary conditions for an optimization problem with contraints to have a solution.
+
+````matlab
+syms x1 x2 x3 y1 y2 y3 mu1 mu2
+C1 = [9 7 3
+      8 4 1
+      5 3 2];
+
+C2 = [8 3 1
+      9 6 5
+      1 4 2]';
+
+row_player = [x1
+              x2
+              x3];
+
+column_player = [y1
+                 y2
+                 y3];
+
+p = m*n*3 + 2;
+equations = [];
+
+for i = 1:m
+    equations = [ equations
+                  C1(i,:) * (column_player) + mu1 >= 0
+                  row_player(i) >= 0
+                  row_player(i)*(C1(i,:) * (column_player) + mu1) == 0];
+end 
+
+for i = 1:n
+    equations = [ equations
+                  C2(i,:) * (row_player) + mu2 >= 0 
+                  column_player(i) >= 0
+                  column_player(i)*(C2(i,:) * (row_player) + mu2) == 0];
+end 
+
+equations = [ equations
+              row_player(1) + row_player(2) + row_player(3) == 1
+              column_player(1) + column_player(2) + column_player(3)== 1 ]
+
+variables = [x1, x2, x3, y1, y2, y3, mu1, mu2]
+[x1, x2, x3, y1, y2, y3, mu1, mu2] = solve(equations,variables)
+````
+
+> Output
+$$\left(\begin{array}{cccccccc}
+x_1 \left(1\right) & x_2 \left(1\right) & x_3 \left(1\right) & y_1 \left(1\right) & y_2 \left(1\right) & y_3 \left(1\right) & \mu_1 \left(1\right) & \mu_2 \left(1\right)
+\end{array}\right)=\left(\begin{array}{cccccccc}
+0 & 0 & 1 & 1 & 0 & 0 & -5 & -1
+\end{array}\right)$$
+
+$$\left(\begin{array}{cccccccc}
+x_1 \left(2\right) & x_2 \left(2\right) & x_3 \left(2\right) & y_1 \left(2\right) & y_2 \left(2\right) & y_3 \left(2\right) & \mu_1 \left(2\right) & \mu_2 \left(2\right)
+\end{array}\right)=\left(\begin{array}{cccccccc}
+0 & 1 & 0 & 0 & 0 & 1 & -1 & -5
+\end{array}\right)$$
+
+$$\left(\begin{array}{cccccccc}
+x_1 \left(3\right) & x_2 \left(3\right) & x_3 \left(3\right) & y_1 \left(3\right) & y_2 \left(3\right) & y_3 \left(3\right) & \mu_1 \left(3\right) & \mu_2 \left(3\right)
+\end{array}\right)=\left(\begin{array}{cccccccc}
+0 & \frac{1}{5} & \frac{4}{5} & \frac{1}{4} & 0 & \frac{3}{4} & -\frac{11}{4} & -\frac{13}{5}
+\end{array}\right)$$
