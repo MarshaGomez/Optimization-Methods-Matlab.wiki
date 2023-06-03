@@ -80,6 +80,7 @@ variables = [x1, x2, x3, y1, y2, y3, mu1, mu2]
 ````
 
 > Output
+
 $$\left(\begin{array}{cccccccc}
 x_1 \left(1\right) & x_2 \left(1\right) & x_3 \left(1\right) & y_1 \left(1\right) & y_2 \left(1\right) & y_3 \left(1\right) & \mu_1 \left(1\right) & \mu_2 \left(1\right)
 \end{array}\right)=\left(\begin{array}{cccccccc}
