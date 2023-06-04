@@ -1,5 +1,12 @@
 [Exercise 11.](https://github.com/MarshaGomez/Optimization-Methods-Matlab/raw/master/Exams/Exam_11.mlx) Consider the following multi-objective problem:
 
+$$\left\lbrace \begin{array}{ll}
+\mathrm{minimize} & x_1^2 +x_2^2 -16x_1 -12x_2 ,-x_1 +2x_2 \\
+s\ldotp t & x_1 +x_2 \le 10\\
+ & x_1 \ge 0\\
+ & x_2 \ge 0
+\end{array}\right.$$
+
 ## 11.1 Is it a convex problem? Why?
 
 We have to analyze individualy the convexity of each Objective Function and the constraints.
